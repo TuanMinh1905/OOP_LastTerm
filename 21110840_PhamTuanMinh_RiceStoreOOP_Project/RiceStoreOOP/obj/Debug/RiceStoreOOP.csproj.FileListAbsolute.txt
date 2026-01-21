@@ -1,0 +1,6 @@
+C:\Users\GP\Desktop\School_HK2_2425\OOP\CuoiKi_OOP\Official\RiceStoreOOP_Project\RiceStoreOOP\bin\Debug\RiceStoreOOP.exe
+C:\Users\GP\Desktop\School_HK2_2425\OOP\CuoiKi_OOP\Official\RiceStoreOOP_Project\RiceStoreOOP\bin\Debug\RiceStoreOOP.pdb
+C:\Users\GP\Desktop\School_HK2_2425\OOP\CuoiKi_OOP\Official\RiceStoreOOP_Project\RiceStoreOOP\obj\Debug\RiceStoreOOP.csproj.AssemblyReference.cache
+C:\Users\GP\Desktop\School_HK2_2425\OOP\CuoiKi_OOP\Official\RiceStoreOOP_Project\RiceStoreOOP\obj\Debug\RiceStoreOOP.csproj.CoreCompileInputs.cache
+C:\Users\GP\Desktop\School_HK2_2425\OOP\CuoiKi_OOP\Official\RiceStoreOOP_Project\RiceStoreOOP\obj\Debug\RiceStoreOOP.exe
+C:\Users\GP\Desktop\School_HK2_2425\OOP\CuoiKi_OOP\Official\RiceStoreOOP_Project\RiceStoreOOP\obj\Debug\RiceStoreOOP.pdb

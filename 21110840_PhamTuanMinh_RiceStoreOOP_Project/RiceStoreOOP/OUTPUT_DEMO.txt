@@ -1,0 +1,66 @@
+[LOG] Created order ORD-0001 for C001
+[EVENT] OrderCreated: ORD-0001 for customer C001
+[LOG] Created order ORD-0002 for M001
+[EVENT] OrderCreated: ORD-0002 for customer M001
+[LOG] Created order ORD-0003 for M002
+[EVENT] OrderCreated: ORD-0003 for customer M002
+[LOG] Created order ORD-0004 for C002
+[EVENT] OrderCreated: ORD-0004 for customer C002
+[LOG] Cancelled order ORD-0004
+[LOG] Paid order ORD-0001 total=473,000
+[EVENT] OrderPaid: ORD-0001 total=473,000 đ
+[LOG] Member points +5 => total=155
+[LOG] Paid order ORD-0002 total=566,720
+[EVENT] OrderPaid: ORD-0002 total=566,720 đ
+[LOG] Member points +8 => total=228
+[LOG] Paid order ORD-0003 total=899,580
+[EVENT] OrderPaid: ORD-0003 total=899,580 đ
+
+===== INVOICE ORD-0002 =====
+Customer : M001 - Nguyễn Minh Đạo (StoreCustomer)
+Created  : 2025-12-27 10:30
+Status   : Paid
+---- Items ----
+ - Gạo Thơm Jasmine | 10kg | 32,000 đ/kg | 320,000 đ
+ - Gạo Thơm | 5kg | 30,000 đ/kg | 150,000 đ
+ - Gạo Lứt | 2kg | 45,000 đ/kg | 90,000 đ
+Subtotal : 560,000 đ
+Discount : -44,800 đ
+VAT (10%): 51,520 đ
+TOTAL    : 566,720 đ
+========================
+
+===== LINQ 1: Orders by status (Paid) - lambda =====
+- ORD-0001 | C001 | 473,000 đ
+- ORD-0002 | M001 | 566,720 đ
+- ORD-0003 | M002 | 899,580 đ
+
+===== LINQ 2: Total revenue (Paid) - lambda =====
+Total revenue = 1,939,300 đ
+
+===== LINQ 3: Top 3 products by kg - lambda =====
+- Gạo ST25 : 25 kg
+- Gạo Tấm : 10 kg
+- Gạo Thơm Jasmine : 10 kg
+
+===== LINQ 4: Customers spent > 500,000 - lambda =====
+- M002 | Cao Hồng Anh | spent=899,580 đ
+- M001 | Nguyễn Minh Đạo | spent=566,720 đ
+
+===== LINQ 5: Revenue by customer type - lambda =====
+- StoreCustomer : 1,466,300 đ
+- WalkInCustomer : 473,000 đ
+
+===== LINQ 6: Detail sales report - query expression =====
+- ORD-0001 | C001 | R01 | Gạo ST25 | 5kg | 190,000 đ
+- ORD-0001 | C001 | R05 | Gạo Tấm | 10kg | 240,000 đ
+- ORD-0002 | M001 | R02 | Gạo Thơm Jasmine | 10kg | 320,000 đ
+- ORD-0002 | M001 | R06 | Gạo Thơm | 5kg | 150,000 đ
+- ORD-0002 | M001 | R03 | Gạo Lứt | 2kg | 90,000 đ
+- ORD-0003 | M002 | R01 | Gạo ST25 | 20kg | 760,000 đ
+- ORD-0003 | M002 | R04 | Gạo Nếp | 5kg | 180,000 đ
+
+===== BONUS Query Expression: VIP members =====
+- M002 | Cao Hồng Anh | tier=VIP | points=228
+
+Done. Press any key to exit...

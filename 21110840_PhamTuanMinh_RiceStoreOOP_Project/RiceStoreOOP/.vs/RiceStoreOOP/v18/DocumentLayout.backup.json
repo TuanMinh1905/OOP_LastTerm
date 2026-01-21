@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\GP\\Desktop\\School_HK2_2425\\OOP\\CuoiKi_OOP\\21110840_PhamTuanMinh_CuoiKi\\21110840_PhamTuanMinh_RiceStoreOOP_Project\\RiceStoreOOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8676F4B6-FDFA-4BE7-8E19-4C73C9D150B6}|RiceStoreOOP.csproj|c:\\users\\gp\\desktop\\school_hk2_2425\\oop\\cuoiki_oop\\21110840_phamtuanminh_cuoiki\\21110840_phamtuanminh_ricestoreoop_project\\ricestoreoop\\output_demo.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8676F4B6-FDFA-4BE7-8E19-4C73C9D150B6}|RiceStoreOOP.csproj|solutionrelative:output_demo.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8676F4B6-FDFA-4BE7-8E19-4C73C9D150B6}|RiceStoreOOP.csproj|c:\\users\\gp\\desktop\\school_hk2_2425\\oop\\cuoiki_oop\\21110840_phamtuanminh_cuoiki\\21110840_phamtuanminh_ricestoreoop_project\\ricestoreoop\\services\\salesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8676F4B6-FDFA-4BE7-8E19-4C73C9D150B6}|RiceStoreOOP.csproj|solutionrelative:services\\salesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8676F4B6-FDFA-4BE7-8E19-4C73C9D150B6}|RiceStoreOOP.csproj|c:\\users\\gp\\desktop\\school_hk2_2425\\oop\\cuoiki_oop\\21110840_phamtuanminh_cuoiki\\21110840_phamtuanminh_ricestoreoop_project\\ricestoreoop\\core\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8676F4B6-FDFA-4BE7-8E19-4C73C9D150B6}|RiceStoreOOP.csproj|solutionrelative:core\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SalesService.cs",
+              "DocumentMoniker": "C:\\Users\\GP\\Desktop\\School_HK2_2425\\OOP\\CuoiKi_OOP\\21110840_PhamTuanMinh_CuoiKi\\21110840_PhamTuanMinh_RiceStoreOOP_Project\\RiceStoreOOP\\Services\\SalesService.cs",
+              "RelativeDocumentMoniker": "Services\\SalesService.cs",
+              "ToolTip": "C:\\Users\\GP\\Desktop\\School_HK2_2425\\OOP\\CuoiKi_OOP\\21110840_PhamTuanMinh_CuoiKi\\21110840_PhamTuanMinh_RiceStoreOOP_Project\\RiceStoreOOP\\Services\\SalesService.cs",
+              "RelativeToolTip": "Services\\SalesService.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAIwG8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T07:43:51.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IPrintable.cs",
+              "DocumentMoniker": "C:\\Users\\GP\\Desktop\\School_HK2_2425\\OOP\\CuoiKi_OOP\\21110840_PhamTuanMinh_CuoiKi\\21110840_PhamTuanMinh_RiceStoreOOP_Project\\RiceStoreOOP\\Core\\IPrintable.cs",
+              "RelativeDocumentMoniker": "Core\\IPrintable.cs",
+              "ToolTip": "C:\\Users\\GP\\Desktop\\School_HK2_2425\\OOP\\CuoiKi_OOP\\21110840_PhamTuanMinh_CuoiKi\\21110840_PhamTuanMinh_RiceStoreOOP_Project\\RiceStoreOOP\\Core\\IPrintable.cs",
+              "RelativeToolTip": "Core\\IPrintable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T07:31:28.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OUTPUT_DEMO.txt",
+              "DocumentMoniker": "C:\\Users\\GP\\Desktop\\School_HK2_2425\\OOP\\CuoiKi_OOP\\21110840_PhamTuanMinh_CuoiKi\\21110840_PhamTuanMinh_RiceStoreOOP_Project\\RiceStoreOOP\\OUTPUT_DEMO.txt",
+              "RelativeDocumentMoniker": "OUTPUT_DEMO.txt",
+              "ToolTip": "C:\\Users\\GP\\Desktop\\School_HK2_2425\\OOP\\CuoiKi_OOP\\21110840_PhamTuanMinh_CuoiKi\\21110840_PhamTuanMinh_RiceStoreOOP_Project\\RiceStoreOOP\\OUTPUT_DEMO.txt",
+              "RelativeToolTip": "OUTPUT_DEMO.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-18T06:42:14.764Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
